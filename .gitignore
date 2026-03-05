@@ -1,0 +1,145 @@
+###############################################################################
+# .NET 8 Backend
+###############################################################################
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+## NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/repositories.config
+*.nuget.props
+*.nuget.targets
+
+## Visual Studio / Rider project files
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+
+## Publish output
+publish/
+**/publish/
+
+## Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResult.xml
+coverage.xml
+*.coverage
+*.coveragexml
+coverage/
+
+## Entity Framework migrations auto-generated files (keep migrations, ignore snapshots)
+**/Migrations/*.Designer.cs
+
+## App settings with secrets (keep template, ignore local overrides)
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## dotnet tool manifest
+.config/dotnet-tools.json
+
+## Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+## Crash dumps
+*.dmp
+*.mdmp
+
+## Rider / ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## StyleCop
+StyleCopReport.xml
+
+###############################################################################
+# Angular Frontend
+###############################################################################
+
+## Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.yarn/
+.pnp.js
+.pnp.cjs
+
+## Angular build output
+dist/
+.angular/
+
+## Angular SSR / Nx cache
+.cache/
+.nx/cache/
+
+## Environment files with secrets (keep template, ignore local overrides)
+src/environments/environment.local.ts
+
+## Generated files
+*.js.map
+*.css.map
+
+## Compiled output
+*.ngfactory.ts
+*.ngsummary.json
+
+## Unit tests / coverage
+coverage/
+.nyc_output/
+junit.xml
+
+## End-to-end test results (Cypress / Playwright)
+cypress/videos/
+cypress/screenshots/
+test-results/
+playwright-report/
+
+## Package manager lock files (uncomment if not committing lock files)
+# package-lock.json
+# yarn.lock
+
+## OS-specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Editor config
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+## Miscellaneous
+*.orig
+*.rej
